@@ -70,6 +70,7 @@ export default {
         items: [
           { text: "Supabase Setup", link: "/supabase-setup" },
           { text: "Local Development", link: "/local-development" },
+          { text: "Seed a Preset User", link: "/seed-preset-user" },
           { text: "Deployment", link: "/deployment" },
           { text: "Docker Setup", link: "/docker" },
         ],

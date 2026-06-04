@@ -22,6 +22,7 @@
     "webapp:setup": "pnpm --filter @shelf/webapp run setup",
     "webapp:deploy:staging": "fly deploy --remote-only --app shelf-webapp-staging --dockerfile apps/webapp/Dockerfile",
     "webapp:deploy:production": "fly deploy --remote-only --app shelf-webapp --dockerfile apps/webapp/Dockerfile",
+    "webapp:seed:preset-user": "pnpm --filter @shelf/webapp seed:preset-user",
     "webapp:seed:reporting-demo": "pnpm --filter @shelf/webapp seed:reporting-demo",
     "webapp:seed:reporting-demo:staging": "pnpm --filter @shelf/webapp seed:reporting-demo:staging",
     "webapp:clean:reporting-demo": "pnpm --filter @shelf/webapp clean:reporting-demo",
